@@ -1,0 +1,30 @@
+body {
+    background: gray;
+    text-align: center;
+}
+
+.card {
+    display: inline-block;
+    width: 200px;
+    padding: 15px;
+    margin: 25px;
+    background: #f2d99b;
+    border: 1.5px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    position: relative;
+    border-radius: 15px;
+}
+
+.card h3 {
+    text-shadow: 1px 1px 0 white, 2px 2px 3px #555;
+}
+
+.card::before {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 10px;
+    background: black;
+    margin: -25px auto 10px;
+    border-radius: 5px 5px 0 0;
+}
